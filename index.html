@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Expense Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Expense Tracker</h1>
+
+<div class="budget-input">
+
+<h2>Set Monthly Budget</h2>
+
+<input type="number" id="budgetInput" placeholder="Enter Monthly Budget">
+
+<button onclick="setBudget()">Set Budget</button>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Monthly Budget</h3>
+<p>₹ <span id="budget">10000</span></p>
+</div>
+
+<div class="card">
+
+<h3>Total Spent</h3>
+
+<p>₹ <span id="spent">0</span></p>
+
+<div class="progress-bar">
+<div id="progress"></div>
+</div>
+
+<p id="percentText">0%</p>
+
+</div>
+
+<div class="card">
+<h3>Remaining</h3>
+<p>₹ <span id="remaining">10000</span></p>
+</div>
+
+</div>
+
+<div class="expense-form">
+
+<h2>Add Expense</h2>
+
+<input type="text" id="name" placeholder="Expense Name">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Other</option>
+</select>
+
+<button id="addBtn" onclick="addExpense()">Add Expense</button>
+
+<p id="budgetWarning" class="warning-msg"></p>
+
+</div>
+
+<div class="expense-list">
+
+<h2>Expense History</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Amount</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="expenseTable"></tbody>
+
+</table>
+
+</div>
+
+<div class="chart-container">
+
+<h2>Expense Chart</h2>
+
+<canvas id="expenseChart"></canvas>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
